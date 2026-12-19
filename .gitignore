@@ -1,0 +1,35 @@
+# ---- Python 虚拟环境 ----
+ha-venv/
+wheels/
+
+# ---- Home Assistant 本地配置（含实体注册表等私有数据）----
+ha-config/
+downloads/
+
+# ---- 凭据 / 令牌（严禁提交）----
+jdread-token.txt
+ha-refresh-token.txt
+*token*.txt
+smart-home-hub/config.json
+*.keystore
+*.jks
+
+# ---- 构建产物 ----
+android-hub/build/
+android-hub/output/
+jdread-ha/build/
+jdread-ha/output/
+
+# ---- 日志 ----
+*.log
+
+# ---- 编辑器 / 系统 ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# ---- WorkBuddy 工作区数据 ----
+.workbuddy/
+.chrome-cdp-test/
